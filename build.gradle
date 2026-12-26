@@ -106,7 +106,7 @@ dependencies {
 
 remapJar {
     archiveClassifier.set(null)
-    setArchivesBaseName("${rootProject.archives_base_name}-mc${rootProject.minecraft_version}")
+    base.archivesName = "${rootProject.archives_base_name}-mc${rootProject.minecraft_version}"
 }
 
 processResources {
